@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="정비사업전문관리업체와 추진위원회/조합 실무자를 위한 정비사업 업무관리 플랫폼"
+    />
+    <title>정비CRM | 정비사업 업무관리 플랫폼</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="주요 메뉴">
+        <a class="brand" href="#top" aria-label="정비CRM 홈">
+          <span class="brand-mark">정</span>
+          <span>정비CRM</span>
+        </a>
+        <div class="nav-links">
+          <a href="#problem">문제</a>
+          <a href="#solution">기능</a>
+          <a href="#adoption">도입 방식</a>
+          <a href="#contact">문의</a>
+        </div>
+        <a class="button button-small button-primary" href="#contact">사업장 1개로 시작하기</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-grid container">
+          <div class="hero-copy">
+            <p class="eyebrow">정비사업 업무관리 플랫폼</p>
+            <h1>정비사업 현장의 흐름을 한 화면에</h1>
+            <p class="hero-lede">
+              조합원/토지등소유자 관리, 동의율 현황, 총회 준비, 민원 이력, 문서 정리,
+              사업장별 진행 상황을 엑셀과 카톡 대신 하나의 운영 화면에서 관리하세요.
+            </p>
+            <p class="supporting-copy">
+              추진위원장, 정비업체 대표, 실무 PM이 함께 보는 정비사업 업무관리 플랫폼
+            </p>
+            <div class="button-row">
+              <a class="button button-primary" href="#contact">사업장 1개로 시작하기</a>
+              <a class="button button-secondary" href="#demo">데모 화면 보기</a>
+            </div>
+          </div>
+
+          <div id="demo" class="dashboard-shell" aria-label="정비CRM 대시보드 예시">
+            <div class="dashboard-topbar">
+              <div>
+                <p class="dash-label">대표 대시보드</p>
+                <strong>전체 사업장 운영 현황</strong>
+              </div>
+              <span class="badge badge-blue">이번 달 기준</span>
+            </div>
+            <div class="kpi-grid">
+              <div class="kpi">
+                <span>진행 사업장</span>
+                <strong>6</strong>
+              </div>
+              <div class="kpi">
+                <span>관리 대상</span>
+                <strong>4,820명</strong>
+              </div>
+              <div class="kpi">
+                <span>동의율 위험</span>
+                <strong>2</strong>
+              </div>
+              <div class="kpi">
+                <span>총회/설명회</span>
+                <strong>4건</strong>
+              </div>
+            </div>
+
+            <div class="dashboard-main">
+              <aside class="site-list" aria-label="사업장 목록">
+                <div class="site-item active">
+                  <div>
+                    <strong>A구역</strong>
+                    <span>조합설립 준비</span>
+                  </div>
+                  <b>68.4%</b>
+                </div>
+                <div class="site-item">
+                  <div>
+                    <strong>B구역</strong>
+                    <span>총회 준비</span>
+                  </div>
+                  <b>D-14</b>
+                </div>
+                <div class="site-item">
+                  <div>
+                    <strong>C구역</strong>
+                    <span>사업시행인가</span>
+                  </div>
+                  <b>보완 2</b>
+                </div>
+              </aside>
+
+              <section class="site-detail" aria-label="선택 사업장 상세">
+                <div class="detail-head">
+                  <div>
+                    <span class="dash-label">A구역</span>
+                    <strong>조합설립 준비</strong>
+                  </div>
+                  <span class="badge badge-risk">보완 필요</span>
+                </div>
+                <div class="progress-block">
+                  <div class="progress-meta">
+                    <span>현재 유효 동의율</span>
+                    <strong>68.4%</strong>
+                  </div>
+                  <div class="progress-track" aria-hidden="true">
+                    <span style="width: 68.4%"></span>
+                  </div>
+                  <div class="progress-notes">
+                    <span>목표 75%</span>
+                    <span>검수 대기 3.1%</span>
+                    <span>보완 2.7%</span>
+                  </div>
+                </div>
+                <div class="detail-grid">
+                  <div>
+                    <span>미징구 대상</span>
+                    <strong>184명</strong>
+                  </div>
+                  <div>
+                    <span>최근 민원</span>
+                    <strong>6건</strong>
+                  </div>
+                  <div>
+                    <span>제출 예정</span>
+                    <strong>3일 후</strong>
+                  </div>
+                  <div>
+                    <span>담당 PM</span>
+                    <strong>김PM</strong>
+                  </div>
+                </div>
+              </section>
+
+              <aside class="task-panel" aria-label="오늘 할 일">
+                <div class="panel-title">
+                  <strong>오늘 할 일</strong>
+                  <span class="badge badge-gray">4건</span>
+                </div>
+                <ul class="check-list">
+                  <li>설명회 대상자 재안내</li>
+                  <li>미수령 위임장 확인</li>
+                  <li>구청 보완자료 제출</li>
+                  <li>총회 참석 리스트 업데이트</li>
+                </ul>
+              </aside>
+            </div>
+
+            <div class="dashboard-bottom">
+              <div>
+                <span class="dash-label">최근 문서</span>
+                <p>조합설립 동의서 검수 목록</p>
+              </div>
+              <div>
+                <span class="dash-label">최근 이슈</span>
+                <p>공유자 동의 누락 확인 중</p>
+              </div>
+              <div>
+                <span class="dash-label">최근 연락</span>
+                <p>토지등소유자 12명 재안내</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="problem" class="section section-muted">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">현장의 문제</p>
+            <h2>정비사업은 많은 일이 아니라, 많은 누락이 문제입니다</h2>
+            <p>
+              사업장별 엑셀 파일, 담당자별 연락 이력, 따로 관리되는 동의율,
+              총회 준비 자료와 문서 폴더, 반복되는 보고 정리. 대표는 전체 현황을 늦게 보고,
+              실무자는 매번 다시 정리합니다.
+            </p>
+          </div>
+          <div class="problem-grid">
+            <article class="compact-card">
+              <span>01</span>
+              <p>사업장별 엑셀 파일이 따로 흩어져 있습니다.</p>
+            </article>
+            <article class="compact-card">
+              <span>02</span>
+              <p>조합원/토지등소유자 연락 이력이 담당자마다 다릅니다.</p>
+            </article>
+            <article class="compact-card">
+              <span>03</span>
+              <p>동의율 숫자와 실제 서류 상태가 바로 연결되지 않습니다.</p>
+            </article>
+            <article class="compact-card">
+              <span>04</span>
+              <p>총회 준비, 서면결의, 위임장, 참석 현황이 따로 관리됩니다.</p>
+            </article>
+            <article class="compact-card">
+              <span>05</span>
+              <p>구청 보완자료, 공문, 회의록, 계약서가 폴더마다 섞여 있습니다.</p>
+            </article>
+            <article class="compact-card">
+              <span>06</span>
+              <p>대표는 전체 리스크를 늦게 보고, 실무자는 매번 다시 정리합니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="solution" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">정리되는 흐름</p>
+            <h2>정비사업 실무를 하나의 흐름으로 정리합니다</h2>
+            <p>
+              사업장, 사람, 동의율, 총회, 문서, 민원을 따로 보지 않고 하나의 업무 흐름 안에서
+              연결해 관리합니다.
+            </p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-number">1</span>
+              <h3>사업장 대시보드</h3>
+              <p>여러 사업장의 현재 단계, 다음 일정, 리스크, 담당자, 오늘 할 일을 한 화면에서 봅니다.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number">2</span>
+              <h3>조합원 / 토지등소유자 관리</h3>
+              <p>기본정보, 소유 정보, 연락 이력, 성향, 동의 상태와 다음 액션을 함께 관리합니다.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number">3</span>
+              <h3>동의율 관리</h3>
+              <p>동의율 숫자만 보지 않고 누구에게 어떤 서류가 부족한지까지 연결합니다.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number">4</span>
+              <h3>총회 / 설명회 준비</h3>
+              <p>대상자 명단, 참석, 위임, 서면결의, 발송 현황과 후속 체크를 정리합니다.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number">5</span>
+              <h3>문서 및 증빙 정리</h3>
+              <p>공문, 의사록, 계약서, 동의서, 보완요청 자료를 사업장별 문서함으로 모읍니다.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number">6</span>
+              <h3>민원 / 이슈 / 업무 추적</h3>
+              <p>누가 어떤 이슈를 제기했고 누가 대응 중이며 다음 조치가 무엇인지 추적합니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">대상별 가치</p>
+            <h2>보는 사람에 따라 필요한 가치가 다릅니다</h2>
+            <p>
+              추진위원장에게는 더 투명한 보고를, 정비업체 대표에게는 여러 사업장을 관리하는
+              운영 기준을, 실무자에게는 덜 흩어지고 덜 반복되는 업무 흐름을 제공합니다.
+            </p>
+          </div>
+          <div class="audience-grid">
+            <article class="audience-card">
+              <p class="audience-label">추진위원장 / 조합 측</p>
+              <h3>더 투명한 보고와 빠른 의사결정</h3>
+              <ul>
+                <li>동의율, 총회, 문서 상태를 명확하게 확인</li>
+                <li>정비업체의 업무 진행 상황을 체계적으로 공유</li>
+                <li>사업장 리스크를 더 빠르게 파악</li>
+              </ul>
+            </article>
+            <article class="audience-card highlighted">
+              <p class="audience-label">정비업체 대표</p>
+              <h3>여러 사업장을 관리하는 운영 기준</h3>
+              <ul>
+                <li>여러 현장의 진행 상황을 한 화면에서 파악</li>
+                <li>실무자의 업무 방식 표준화</li>
+                <li>누락과 리스크 감소</li>
+                <li>회사 차원의 운영 품질 향상</li>
+              </ul>
+            </article>
+            <article class="audience-card">
+              <p class="audience-label">실무 PM / 담당자</p>
+              <h3>덜 흩어지고 덜 반복되는 업무</h3>
+              <ul>
+                <li>연락 이력, 문서, 일정이 한 곳에 정리</li>
+                <li>총회/동의서/민원 업무를 흐름으로 관리</li>
+                <li>반복 보고자료 작성 부담 감소</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split-section">
+          <div>
+            <p class="eyebrow">대표 설득 포인트</p>
+            <h2>이건 한 사업장을 위한 도구가 아니라, 회사의 운영 기준이 될 수 있습니다</h2>
+            <p>
+              사업장이 늘어날수록 엑셀은 늘지만, 체계는 생기지 않습니다. 운영 도구가 있으면
+              실무자가 바뀌어도 업무 흐름이 유지되고, 대표는 여러 사업장의 상태를 늦지 않게
+              확인할 수 있습니다.
+            </p>
+            <p>
+              한 사업장에서 시작해도 좋습니다. 하지만 구조는 여러 사업장 운영을 전제로 설계됩니다.
+            </p>
+          </div>
+          <div class="scale-diagram" aria-label="도입 확장 구조">
+            <div class="scale-card">
+              <span>1</span>
+              <strong>사업장 1개</strong>
+              <p>현재 명단과 문서 기준으로 정리</p>
+            </div>
+            <div class="scale-arrow" aria-hidden="true"></div>
+            <div class="scale-card">
+              <span>2</span>
+              <strong>운영 화면</strong>
+              <p>대표와 실무자가 같은 현황 확인</p>
+            </div>
+            <div class="scale-arrow" aria-hidden="true"></div>
+            <div class="scale-card">
+              <span>3</span>
+              <strong>회사 표준</strong>
+              <p>다른 사업장으로 구조 확장</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="adoption" class="section section-muted">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">도입 방식</p>
+            <h2>어렵게 도입하지 않습니다</h2>
+            <p>처음부터 대규모 구축으로 시작하지 않고, 사업장 1개 기준으로 먼저 검증합니다.</p>
+          </div>
+          <div class="stepper">
+            <article class="step">
+              <span>1단계</span>
+              <h3>사업장 1개로 시작</h3>
+              <p>현재 사용 중인 엑셀, 명단, 문서 폴더를 기준으로 구조를 정리합니다.</p>
+            </article>
+            <article class="step">
+              <span>2단계</span>
+              <h3>핵심 화면 구축</h3>
+              <p>사업장 대시보드, 조합원/토지등소유자 관리, 동의율 현황, 총회 준비 현황을 먼저 구성합니다.</p>
+            </article>
+            <article class="step">
+              <span>3단계</span>
+              <h3>다른 사업장으로 확장</h3>
+              <p>검증된 구조를 회사의 다른 사업장에도 적용해 운영 방식을 표준화합니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container reality-box">
+          <div>
+            <p class="eyebrow">현실적인 범위</p>
+            <h2>모든 것을 대체하려는 시스템은 아닙니다</h2>
+          </div>
+          <div class="reality-content">
+            <ul class="no-list">
+              <li>공공 정비사업 시스템을 대체하려는 것이 아닙니다.</li>
+              <li>전자투표나 전자서명 자체 서비스를 처음부터 만들려는 것도 아닙니다.</li>
+              <li>복잡한 회계 ERP부터 시작하지도 않습니다.</li>
+            </ul>
+            <p>
+              정비업체와 조합 실무가 실제로 가장 많이 겪는 사업장 관리, 동의율, 총회 준비,
+              문서, 민원, 진행 상황 정리에 집중합니다.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section final-cta">
+        <div class="container cta-panel">
+          <p class="eyebrow">시범 적용</p>
+          <h2>우리 사업장부터 시작해보세요</h2>
+          <p>
+            추진위원장으로서 더 명확하게 보고 싶거나, 정비업체 대표로서 여러 사업장을 더
+            체계적으로 운영하고 싶다면 사업장 1개 기준으로 먼저 시작할 수 있습니다.
+          </p>
+          <div class="button-row centered">
+            <a class="button button-primary" href="mailto:contact@example.com">사업장 1개 시범 적용 문의</a>
+            <a class="button button-secondary" href="mailto:contact@example.com?subject=정비업체용 데모 요청">정비업체용 데모 요청</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>정비CRM</strong>
+          <p>정비사업 업무관리 플랫폼</p>
+        </div>
+        <p>문의: contact@example.com</p>
+      </div>
+    </footer>
+  </body>
+</html>
